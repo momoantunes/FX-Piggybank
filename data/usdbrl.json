@@ -8090,5 +8090,17 @@
       "cotacaoCompra": 5.5969,
       "tipoBoletim": "Intermediário"
     }
+  },
+  {
+    "pair": "USD/BRL",
+    "bid": 5.6065,
+    "ask": null,
+    "timestamp_iso": "2026-12-03T20:28:09.207731+00:00",
+    "source": "BCB PTAX",
+    "raw": {
+      "dataHoraCotacao": "2026-12-03 13:07:19.57246",
+      "cotacaoCompra": 5.6059,
+      "tipoBoletim": "Fechamento PTAX"
+    }
   }
 ]
