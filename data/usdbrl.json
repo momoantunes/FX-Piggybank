@@ -8534,5 +8534,17 @@
       "cotacaoCompra": 5.6629,
       "tipoBoletim": "Fechamento PTAX"
     }
+  },
+  {
+    "pair": "USD/BRL",
+    "bid": 5.6635,
+    "ask": null,
+    "timestamp_iso": "2026-12-23T00:14:45.698888+00:00",
+    "source": "BCB PTAX",
+    "raw": {
+      "dataHoraCotacao": "2026-12-22 13:11:21.128598",
+      "cotacaoCompra": 5.6629,
+      "tipoBoletim": "Fechamento"
+    }
   }
 ]
